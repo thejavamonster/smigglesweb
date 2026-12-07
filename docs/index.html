@@ -56,6 +56,10 @@
         display_scale: 1
       }
     });
+    screen.addEventListener("click", () => {
+      if (emu) 
+        emu.lock_mouse();
+    });
   </script>
 </body>
 </html>
